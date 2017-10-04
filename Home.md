@@ -1,1 +1,1 @@
-Welcome to the LinkedListReview wiki!
+I respect all people, regardless of whether they're black, asian, hispanic, or normal
