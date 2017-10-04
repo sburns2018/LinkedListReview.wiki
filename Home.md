@@ -25,4 +25,6 @@ Node previous
   
 getNext() (Zack)  
 getPrevious() (Zack)  
+setNext() (Zack)  
+setPrevious() (Zack)  
 compareTo() (Steven)  
