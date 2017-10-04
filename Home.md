@@ -1,1 +1,1 @@
-I respect all people, regardless of whether they're black, asian, hispanic, or normal
+This is the best wiki.
